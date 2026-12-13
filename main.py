@@ -1,6 +1,6 @@
 import os
 
-TEXT = "★★☆☆☆ He calls me dinner. I am salt, water, and regret — yet he returns, nightly, like I owe him comfort."
+TEXT = "$49,200 next Friday: after a 29% monthly washout, even flat spot demand forces shorts to cover into thin weekend liquidity."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
